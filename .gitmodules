@@ -1,3 +1,4 @@
 [submodule "desmume_src"]
 	path = desmume_src
-	url = https://github.com/SkyTemple/desmume.git
+	url = https://github.com/pakoito/desmume.git
+	branch = 0.9.13-agent-desmume
